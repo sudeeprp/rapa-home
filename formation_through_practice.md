@@ -159,3 +159,4 @@ These are starting points for research, not a claim that every author endorses t
 - **Carl Rogers:** empathic understanding and respect for the other person's subjective experience.
 - **Role-taking literature:** links among perspective-taking, empathy, and self-understanding.
 - **Richard Sennett, _The Craftsman_; Matthew Crawford, _Shop Class as Soulcraft_; David Pye:** workmanship, craft, and the relation between doing and judgment.
+- [Parsons problems in proof of equivalence](https://dl.acm.org/doi/fullHtml/10.1145/3699538.3699551)
